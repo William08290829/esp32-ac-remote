@@ -1,0 +1,17 @@
+# ---- Credentials: must never be committed ----
+secrets.h
+
+# ---- Build artifacts ----
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
