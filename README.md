@@ -12,7 +12,7 @@ then turn it on/off, set the temperature and fan speed, and read back the room t
 ## Architecture
 
 ```
-Blynk app ─────────TLS──> blynk.cloud ───TLS──┐
+Blynk app ─────────TLS──> blynk.cloud ───TLS───┐
                                                ├──> ESP32 ──IR──> air conditioner
 Adafruit Dashboard ──> Adafruit IO ──TLS───────┘        └── DHT11 room temp / humidity
 ```
